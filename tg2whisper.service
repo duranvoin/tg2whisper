@@ -1,0 +1,11 @@
+[Unit]
+Description=Systemd unit for TG Messages decoding
+
+[Service]
+Type=simple
+ExecStart=/home/mikiselev/whisper/whisper.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
